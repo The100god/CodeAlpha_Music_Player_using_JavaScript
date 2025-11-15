@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> Music Player</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="app-container">
+
+        <!--LEFT SIDE: PLAYER -->
+        <div class="player-container">
+            <h1 class="typing">🎶 Music Player</h1>
+
+            <div class="player">
+                <div class="cover">
+                    <img id="cover"
+                        src="https://images.unsplash.com/photo-1458560871784-56d23406c091?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1074"
+                        alt="Album Cover" />
+                </div>
+
+                <div class="song-info">
+                    <h2 id="title">Song Title</h2>
+                    <p id="artist">Artist Name</p>
+                </div>
+
+                <audio id="audio"></audio>
+
+                <div class="controls">
+                    <button id="prev" class="btn"><i class="fa-solid fa-backward"></i></button>
+                    <button id="play" class="btn play"><i class="fa-solid fa-play"></i></button>
+                    <button id="next" class="btn"><i class="fa-solid fa-forward"></i></button>
+                </div>
+
+                <div class="progress-container">
+                    <span id="current-time">0:00</span>
+                    <div class="progress-bar">
+                        <div class="progress"></div>
+                    </div>
+                    <span id="duration">0:00</span>
+                </div>
+
+                <div class="volume-container">
+                    <i class="fa-solid fa-volume-high"></i>
+                    <input type="range" id="volume" min="0" max="1" step="0.01" value="0.8" />
+                </div>
+            </div>
+        </div>
+
+        <!--RIGHT SIDE: PLAYLIST -->
+        <div class="playlist-container">
+            <h2>🎧 Playlist</h2>
+            <ul id="playlist"></ul>
+        </div>
+
+    </div>
+
+    <!-- <script src="https://kit.fontawesome.com/a2d04e5f5e.js" crossorigin="anonymous"></script> -->
+    <script src="script.js"></script>
+</body>
+
+</html>
